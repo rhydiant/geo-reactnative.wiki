@@ -1,1 +1,1 @@
-A time-boxed evaluation of [React Native](https://facebook.github.io/react-native/).
+A time-boxed evaluation of [React Native](https://facebook.github.io/react-native/), primarily for comparison with  [geo-flutter](https://github.com/rhydiant/geo-flutter).
