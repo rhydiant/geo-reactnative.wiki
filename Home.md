@@ -1,1 +1,1 @@
-A time-boxed evaluation of React Native.
+A time-boxed evaluation of [React Native](https://facebook.github.io/react-native/).
